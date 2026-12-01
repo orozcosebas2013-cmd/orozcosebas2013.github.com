@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prueba Rápida</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+    }
+
+    h1 {
+      margin-bottom: 0.5rem;
+      font-size: 1.5rem;
+    }
+
+    p {
+      color: #666;
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .output {
+      margin-top: 1.5rem;
+      font-weight: bold;
+      color: #28a745;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Entorno de Prueba</h1>
+    <p>Haz clic en el botón para ejecutar una función de prueba en JavaScript.</p>
+    <button id="btnTest">Probar Función</button>
+    <div id="output" class="output"></div>
+  </div>
+
+  <script>
+    // Elementos del DOM
+    const button = document.getElementById('btnTest');
+    const output = document.getElementById('output');
+
+    // Evento para la prueba
+    button.addEventListener('click', () => {
+      const ahora = new Date().toLocaleTimeString();
+      output.textContent = `¡Funciona! Click detectado a las ${ahora}`;
+      console.log('Script ejecutado correctamente.');
+    });
+  </script>
+
+</body>
+</html>
